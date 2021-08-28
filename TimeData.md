@@ -1,4 +1,4 @@
-Struct in GameManager
+Struct in [GameManager](GameManager)
 
 ***
 ## 설명
