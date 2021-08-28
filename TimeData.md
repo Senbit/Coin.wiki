@@ -8,4 +8,4 @@ Struct in GameManager
 * hour : 시
 * minute : 분
 ## Constructor
-* TimeData : TimeData 생성자
+* [TimeData](TimeData Constructor): TimeData 생성자
