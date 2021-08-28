@@ -9,6 +9,9 @@ DefaultUI에서 사용하는 Clock UI이다. TimeUI를 상속했으며, TimeUI�
 ## Public Properties
 * void SetTime() : GameManager에 저장된 시간으로 시간을 맞춘다.
 
+***
+
 ## Inhertied Members
-
-
+## Serialized Private Properties
+* **Text** dayText : "일" 텍스트
+* **Text** timeText : "시간" 텍스트
