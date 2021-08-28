@@ -8,7 +8,7 @@
 
 
 ## Public Properties
-* **StatusName** : 캐릭터의 여러 상태의 이름
+* **[StatusName](GameManager.StatusName)** : 캐릭터의 여러 상태의 이름
 * **timeData** : 현재 시간
 
 ## Public Methods
