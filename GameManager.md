@@ -9,7 +9,7 @@
 
 ## Public Properties
 * **[StatusName](GameManager.StatusName)** : 캐릭터의 여러 상태의 이름
-* **timeData** : 현재 시간
+* **[timeData](GameManager.timeData)** : 현재 시간
 
 ## Public Methods
 * **AddStatusValue** : 지정된 Status에 값을 더한다.
