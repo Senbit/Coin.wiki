@@ -1,13 +1,9 @@
-- [GameManager](GameManager)
-    - [Home](Home)
-
-# A collapsible section with markdown
 <details>
-  <summary>Click to expand!</summary>
+  <summary>[GameManager](GameManager)</summary>
   
-  ## Heading
-  1. A numbered
-  2. list
+  * [GameManager](GameManager)
+  * [Home](Home)
+  1. list
      * With some
      * Sub bullets
 </details>
