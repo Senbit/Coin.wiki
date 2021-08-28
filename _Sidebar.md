@@ -1,1 +1,1 @@
-* [GameManager](GameManager.cs)
+* [GameManager](GameManager)
