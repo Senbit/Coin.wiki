@@ -11,7 +11,7 @@
 * **Image** transitionPanel : 화면전환에 쓰이는 Panel이다.
 * **GameObject** controllerCanvas : 컨트롤러를 Enable/Disable 시킬 때 쓰인다.
 * **DefaultUI** defaultUI : 방에 있을 때 기본 UI
-* **ComputerUI ** computerUI : 컴퓨터를 켰을 때 UI
+* **ComputerUI** computerUI : 컴퓨터를 켰을 때 UI
 
 ## Public Methods
 * public void **NextDay()** : 화면전환과 함께 다음날로 시간을 설정한다.
