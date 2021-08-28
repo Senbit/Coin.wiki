@@ -1,1 +1,2 @@
-* [GameManager](GameManager)
+* [GameManager](GameManager)*
+* * [Home](Home)
