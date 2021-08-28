@@ -1,4 +1,4 @@
-public TimeData timeData;
+public [TimeData](TimeData) timeData;
 
 ***
 ## 설명
