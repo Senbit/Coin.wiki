@@ -10,4 +10,4 @@ Struct in [GameManager](GameManager)
 * **minute** : 분
 
 ## Constructor
-* **[TimeData](TimeData_Constructor)**: TimeData 생성자
+* **[TimeData](<TimeData Constructor>)**: TimeData 생성자
