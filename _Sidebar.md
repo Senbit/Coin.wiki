@@ -1,5 +1,4 @@
-<details>
-  <summary>GameManager</summary>
-  
-  * [GameManager](GameManager)
-</details>
+* GameManager
+* GameUI
+* ComputerScreen
+* Interaction
