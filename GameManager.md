@@ -4,7 +4,7 @@
 ***
 
 ## Public Properties
-* **[timeData](GameManager.timeData)** : 현재 시간
+* **[TimeData](GameManager.TimeData)** timeData : 현재 시간
 
 ## Public Methods
 * **AddStatusValue** : 지정된 Status에 값을 더한다.
@@ -13,3 +13,6 @@
 
 ## Enumerator
 * **[StatusName](GameManager.StatusName)** : 캐릭터의 여러 상태의 이름
+
+## Struct
+* **[TimeData](GameManager.TimeData)** : 현재 시간을 저장하는 구조체
