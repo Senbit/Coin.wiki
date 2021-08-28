@@ -1,4 +1,3 @@
-## GameManager.StatusName
 enumeration
 ***
 ## 설명
