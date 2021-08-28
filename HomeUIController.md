@@ -14,4 +14,4 @@
 * **ComputerUI** computerUI : 컴퓨터를 켰을 때 UI
 
 ## Public Methods
-* public void **NextDay()** : 화면전환과 함께 다음날로 시간을 설정한다.
+* void NextDay() : 화면전환과 함께 다음날로 시간을 설정한다.
